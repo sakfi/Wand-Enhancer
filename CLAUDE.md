@@ -1,6 +1,6 @@
 # Wand Enhancer
 
-WPF (.NET Framework 4.8) tool that patches the Wand Electron app's `app.asar`, plus an embedded mobile Remote Web Panel (`web-panel/`, Preact and Vite). Keep changes narrow and preserve the patch pipeline invariants. README.md owns user docs, CONTRIBUTING.md the release process.
+WPFF (.NET Framework 4.8) tool that patches the Wand Electron app's `app.asar`, plus an embedded mobile Remote Web Panel (`web-panel/`, Preact and Vite). Keep changes narrow and preserve the patch pipeline invariants. README.md owns user docs, CONTRIBUTING.md the release process.
 
 ## Commands
 
